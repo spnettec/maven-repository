@@ -24,3 +24,7 @@ These are modified forks of their upstream projects. The 24 POM/JAR files are by
 Seata itself is built in its own reactor and is not an external artifact required by these two CI runs; this initial dependency mirror does not claim to publish all Nacos or Seata server distributions. Fixed-version resolution uses the ordinary Maven path layout. Existing historical releases/snapshots are preserved.
 
 Initial fork additions total 3,525,897 bytes of POM/JAR content; the largest file is 1,276,179 bytes, below GitHub's 50 MiB warning and 100 MiB hard limit. No LFS is used.
+
+## Cloud-managed builds
+
+- SOFA Bolt `1.6.20.3.B`: POM, binary and sources from [fork commit `064569cab0`](https://github.com/spnettec/sofa-bolt/commit/064569cab0516d294b387b5c5bdce313b963f38f) (source tree `0b788b09dfae0c793476bfc91a3a5b82baadcd25`). Full Maven tests: 319 passed. Apache-2.0 license unchanged. SHA-256, SHA-1, MD5 sidecars and lock entries included. Earlier versions preserved.

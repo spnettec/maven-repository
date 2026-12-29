@@ -16,6 +16,9 @@ f9071d9b99664782931beaa16af7c664dca2f9b0302c492701565ea27d05369a  releases/com/g
 9edbd90de4c435129d5ec561e2fd1755befb33c49bd9a4c6e6bed942eb06f05b  releases/com/github/heyoulin/nacos/nacos-logback-adapter-12/3.3.0.B/nacos-logback-adapter-12-3.3.0.B.pom
 f6714f19d34afdb504ba8318f36fcfb270b1d3564e8ec491a66adebfc6270e5a  releases/com/github/heyoulin/sofa-bolt/sofa-bolt/1.6.20.1.B/sofa-bolt-1.6.20.1.B.jar
 3f6c62d16c5250e74550dd27dea44a45e19024e99c45f19319dfa026dbd12bc4  releases/com/github/heyoulin/sofa-bolt/sofa-bolt/1.6.20.1.B/sofa-bolt-1.6.20.1.B.pom
+e6d8b0295414b3ef9f8d3fe85d90795906d6c3f5f2dd83511c4371b0724c65f0  releases/com/github/heyoulin/sofa-bolt/sofa-bolt/1.6.20.3.B/sofa-bolt-1.6.20.3.B-sources.jar
+396a19b49d45732815b431050a276bf3f3cac27929be6d4e8fc63299f0fc5415  releases/com/github/heyoulin/sofa-bolt/sofa-bolt/1.6.20.3.B/sofa-bolt-1.6.20.3.B.jar
+3544dccd1cff07ccedd045255a3661b160ada222b62c77589b28d26836d451d9  releases/com/github/heyoulin/sofa-bolt/sofa-bolt/1.6.20.3.B/sofa-bolt-1.6.20.3.B.pom
 8934668a76a3b778fda9c30ebffa3bf0b815a0349a01e2b7df0703dc238f7214  releases/com/github/heyoulin/sofa-jraft/jraft-core/1.4.1.B/jraft-core-1.4.1.B.jar
 5a21b8ae93c46233d623bbec208c52e085b71e0ec2d6cc20463eee6d990d8f17  releases/com/github/heyoulin/sofa-jraft/jraft-core/1.4.1.B/jraft-core-1.4.1.B.pom
 42d2c88db76fef1cd880bf409e5858ba564470af8af512f5602112da9469cb2a  releases/com/github/heyoulin/sofa-jraft/jraft-extension/1.4.1.B/jraft-extension-1.4.1.B.pom

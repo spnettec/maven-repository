@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<metadata>
+  <groupId>com.github.heyoulin.sofa-bolt</groupId>
+  <artifactId>sofa-bolt</artifactId>
+  <versioning>
+    <release>1.6.20.3.B</release>
+    <versions>
+      <version>1.6.20.3.B</version>
+    <version>1.6.20.1.B</version></versions>
+    <lastUpdated>20261229004352</lastUpdated>
+  </versioning>
+</metadata>
