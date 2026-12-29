@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<metadata>
+  <groupId>com.github.heyoulin.Sentinel</groupId>
+  <artifactId>sentinel-web-adapter-common</artifactId>
+  <versioning>
+    <release>2.0.10.3.B</release>
+    <versions>
+      <version>2.0.10.3.B</version>
+    </versions>
+    <lastUpdated>20261229012452</lastUpdated>
+  </versioning>
+</metadata>
