@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<metadata>
+  <groupId>com.github.heyoulin.nacos</groupId>
+  <artifactId>nacos-auth-plugin</artifactId>
+  <versioning>
+    <release>3.3.2.B</release>
+    <versions>
+      <version>3.3.2.B</version>
+    <version>3.3.0.B</version></versions>
+    <lastUpdated>20261229005214</lastUpdated>
+  </versioning>
+</metadata>

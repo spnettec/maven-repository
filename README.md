@@ -28,3 +28,5 @@ Initial fork additions total 3,525,897 bytes of POM/JAR content; the largest fil
 ## Cloud-managed builds
 
 - SOFA Bolt `1.6.20.3.B`: POM, binary and sources from [fork commit `064569cab0`](https://github.com/spnettec/sofa-bolt/commit/064569cab0516d294b387b5c5bdce313b963f38f) (source tree `0b788b09dfae0c793476bfc91a3a5b82baadcd25`). Full Maven tests: 319 passed. Apache-2.0 license unchanged. SHA-256, SHA-1, MD5 sidecars and lock entries included. Earlier versions preserved.
+
+- Nacos client reactor `3.3.2.B` (11 modules including API/common/client and adapters): [fork commit `4d181c4be`](https://github.com/spnettec/nacos/commit/4d181c4be16f444e5ec19a8442094a752f9a1efc), tree `c532c76dab261b51ff98de966776f8755e419c60`. Reactor Maven tests: 4,685 passed. Retains fork thin-client packaging: declare nacos-api, nacos-common, and nacos-client together as existing fork consumers do. Fresh Maven cache compiled these three dependencies together. This is a client-only dependency release, not a server/Copilot release. Apache-2.0 LICENSE and NOTICE unchanged. SHA-256, SHA-1, MD5 sidecars and lock entries included. Earlier versions preserved.
