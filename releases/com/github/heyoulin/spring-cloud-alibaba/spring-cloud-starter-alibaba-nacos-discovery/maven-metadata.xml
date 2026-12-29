@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<metadata>
+  <groupId>com.github.heyoulin.spring-cloud-alibaba</groupId>
+  <artifactId>spring-cloud-starter-alibaba-nacos-discovery</artifactId>
+  <versioning>
+    <release>2026.0.0.2.B</release>
+    <versions>
+      <version>2026.0.0.2.B</version>
+    </versions>
+    <lastUpdated>20261229013110</lastUpdated>
+  </versioning>
+</metadata>
