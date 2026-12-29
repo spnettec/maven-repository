@@ -46,9 +46,17 @@ f6714f19d34afdb504ba8318f36fcfb270b1d3564e8ec491a66adebfc6270e5a  releases/com/g
 e6d8b0295414b3ef9f8d3fe85d90795906d6c3f5f2dd83511c4371b0724c65f0  releases/com/github/heyoulin/sofa-bolt/sofa-bolt/1.6.20.3.B/sofa-bolt-1.6.20.3.B-sources.jar
 396a19b49d45732815b431050a276bf3f3cac27929be6d4e8fc63299f0fc5415  releases/com/github/heyoulin/sofa-bolt/sofa-bolt/1.6.20.3.B/sofa-bolt-1.6.20.3.B.jar
 3544dccd1cff07ccedd045255a3661b160ada222b62c77589b28d26836d451d9  releases/com/github/heyoulin/sofa-bolt/sofa-bolt/1.6.20.3.B/sofa-bolt-1.6.20.3.B.pom
+24a597760f532f60ee3bc585f2a1b7b5e3564d83db78900e64e533dff80af3a6  releases/com/github/heyoulin/sofa-jraft/jraft-core/1.4.1.2.B/jraft-core-1.4.1.2.B-sources.jar
+66c370dd0801810362059e082f5442c6c047386673fcc95f8eda8891ee40f1c7  releases/com/github/heyoulin/sofa-jraft/jraft-core/1.4.1.2.B/jraft-core-1.4.1.2.B.jar
+0750bd3aa922bf1aca26b50ce884345ce31f63dd54e84e42610a6ec1b924d125  releases/com/github/heyoulin/sofa-jraft/jraft-core/1.4.1.2.B/jraft-core-1.4.1.2.B.pom
 8934668a76a3b778fda9c30ebffa3bf0b815a0349a01e2b7df0703dc238f7214  releases/com/github/heyoulin/sofa-jraft/jraft-core/1.4.1.B/jraft-core-1.4.1.B.jar
 5a21b8ae93c46233d623bbec208c52e085b71e0ec2d6cc20463eee6d990d8f17  releases/com/github/heyoulin/sofa-jraft/jraft-core/1.4.1.B/jraft-core-1.4.1.B.pom
+5d072c0cb9590045da349dc02960c436499ffa4af0854b01b93e99b051abfebf  releases/com/github/heyoulin/sofa-jraft/jraft-extension/1.4.1.2.B/jraft-extension-1.4.1.2.B.pom
 42d2c88db76fef1cd880bf409e5858ba564470af8af512f5602112da9469cb2a  releases/com/github/heyoulin/sofa-jraft/jraft-extension/1.4.1.B/jraft-extension-1.4.1.B.pom
+3faf9ad435c86e132e3081e9308b049cc9c8027544e83dde82319d605115ee96  releases/com/github/heyoulin/sofa-jraft/jraft-parent/1.4.1.2.B/jraft-parent-1.4.1.2.B.pom
 3c495aefe04b7056e7d84128325620fb5ee066bd249472f07b9539701f4999b1  releases/com/github/heyoulin/sofa-jraft/jraft-parent/1.4.1.B/jraft-parent-1.4.1.B.pom
+304cdaf608c6f806359dd652303058ab88d3372ae8b4415efa93b47851696417  releases/com/github/heyoulin/sofa-jraft/rpc-grpc-impl/1.4.1.2.B/rpc-grpc-impl-1.4.1.2.B-sources.jar
+5bf5e87ead7f27abc8b70f029b16a29f626c460d7fdcca9b9a71341b51d0a974  releases/com/github/heyoulin/sofa-jraft/rpc-grpc-impl/1.4.1.2.B/rpc-grpc-impl-1.4.1.2.B.jar
+5830d04cb021877f94fb8e46b9fe5a22a08b1a5a63acf2bc11b88a20b9397b48  releases/com/github/heyoulin/sofa-jraft/rpc-grpc-impl/1.4.1.2.B/rpc-grpc-impl-1.4.1.2.B.pom
 96d80c7467fc70a21deae34d03955a52633b53c109a4c456c72cc9c047e22004  releases/com/github/heyoulin/sofa-jraft/rpc-grpc-impl/1.4.1.B/rpc-grpc-impl-1.4.1.B.jar
 56827afb0b950f81d3607575d7263fb2e23b2fb632fc119465e011e01819a2f8  releases/com/github/heyoulin/sofa-jraft/rpc-grpc-impl/1.4.1.B/rpc-grpc-impl-1.4.1.B.pom
