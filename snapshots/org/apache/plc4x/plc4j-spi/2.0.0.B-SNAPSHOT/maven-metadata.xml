@@ -3,16 +3,16 @@
   <groupId>org.apache.plc4x</groupId>
   <artifactId>plc4j-spi</artifactId>
   <versioning>
-    <lastUpdated>20261229022635</lastUpdated>
+    <lastUpdated>20261231014447</lastUpdated>
     <snapshot>
-      <timestamp>20261229.022635</timestamp>
+      <timestamp>20261231.014447</timestamp>
       <buildNumber>1</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>2.0.0.B-20261229.022635-1</value>
-        <updated>20261229022635</updated>
+        <value>2.0.0.B-20261231.014447-1</value>
+        <updated>20261231014447</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
