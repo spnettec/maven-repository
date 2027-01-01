@@ -79,8 +79,8 @@ b7c0abd6868de5c2b40c0bdf025bf59b8bcd5efccf03d232556941591214e1cc  releases/com/g
 c1273ae0cbb6bf914655e939fa77a52b39d9ffd15a3c07fc2b76849e03e45f77  releases/com/github/heyoulin/seata/json-common-core/2.8.2.B/json-common-core-2.8.2.B-sources.jar
 eaddd5d97549e8bc57edb72a80de94cc68836cd2756b19e607bf4a411644be6d  releases/com/github/heyoulin/seata/json-common-core/2.8.2.B/json-common-core-2.8.2.B.jar
 72c9d51641baea781bfcb56e4530e143bfdeeb168c6386ef8c6e6ba22a30ab3b  releases/com/github/heyoulin/seata/json-common-core/2.8.2.B/json-common-core-2.8.2.B.pom
-fe7a1336842619b8423539103281425593c923ad8dcd36c503c6a2bb61fbbd92  releases/com/github/heyoulin/seata/seata-all/2.8.2.B/seata-all-2.8.2.B-sources.jar
-3d807350ee4820d594a55c4fd728e46fb402ba0221fa43bb3a84e1a5ec000f7c  releases/com/github/heyoulin/seata/seata-all/2.8.2.B/seata-all-2.8.2.B.jar
+2d16743ddb41abe5665c40c1645f74f51744e130c92c019737e1f2159d54bcf9  releases/com/github/heyoulin/seata/seata-all/2.8.2.B/seata-all-2.8.2.B-sources.jar
+325236a135164aa19f281c717d93985b9dc72f73f04bdab6e166446c9f0db9c2  releases/com/github/heyoulin/seata/seata-all/2.8.2.B/seata-all-2.8.2.B.jar
 46641a5ddd4121afee5d48693d2f2034e7ae966564a938987e2c99c502a293e0  releases/com/github/heyoulin/seata/seata-all/2.8.2.B/seata-all-2.8.2.B.pom
 092028b8caf4877af50446de9065d4921d4f87e2ed4c61b54dc26570cacdef5c  releases/com/github/heyoulin/seata/seata-bom/2.8.2.B/seata-bom-2.8.2.B.pom
 78774375e787d27175597ea4f8d69aa52b41a1faf04dc0ac5a0b29b6c88946df  releases/com/github/heyoulin/seata/seata-build/2.8.2.B/seata-build-2.8.2.B.pom
@@ -127,8 +127,8 @@ b423c74e407624373e54a04e545fe6bc6b9d482165c63d14c35fa26454c5f0bc  releases/com/g
 180cd587f8909ffb3f48674caedc69d3ae830618dd9cd0a344e6ab6ccf2e5e1f  releases/com/github/heyoulin/seata/seata-integration-tx-api/2.8.2.B/seata-integration-tx-api-2.8.2.B.jar
 8f4fbfa23b177288bca3dd709928ff63b237a74a43687561fe716b2e1a6467aa  releases/com/github/heyoulin/seata/seata-integration-tx-api/2.8.2.B/seata-integration-tx-api-2.8.2.B.pom
 e9ad487d5e8f6071f49db7bf885d6503373e7fa5c382756bba87c711502ca94c  releases/com/github/heyoulin/seata/seata-parent/2.8.2.B/seata-parent-2.8.2.B.pom
-eb809ec7a359c2726fa446f541f6afd5d19ac24b76cd9db68f1b584861346447  releases/com/github/heyoulin/seata/seata-rm-datasource/2.8.2.B/seata-rm-datasource-2.8.2.B-sources.jar
-d2176183a1e9923db05eea9f4bab872a833b7a16a2bd3918b907adc07689b829  releases/com/github/heyoulin/seata/seata-rm-datasource/2.8.2.B/seata-rm-datasource-2.8.2.B.jar
+540eb28ed2633cb946132814671c3723a68989be100929b34e55384398153cb8  releases/com/github/heyoulin/seata/seata-rm-datasource/2.8.2.B/seata-rm-datasource-2.8.2.B-sources.jar
+457f102e7c62ec37cc4fabc8b57fd313bb03173fe1e6d49dc3895f78b5218651  releases/com/github/heyoulin/seata/seata-rm-datasource/2.8.2.B/seata-rm-datasource-2.8.2.B.jar
 e45370e0bc8294fde8c6b8d562577780ddf5229641d452fbb5c166033bfc0859  releases/com/github/heyoulin/seata/seata-rm-datasource/2.8.2.B/seata-rm-datasource-2.8.2.B.pom
 6b97666a7d697eaa70a8d34e02f32ff69cec44d44cc3ead862a6290b56a2c4cc  releases/com/github/heyoulin/seata/seata-rm/2.8.2.B/seata-rm-2.8.2.B-sources.jar
 dbfc9731abe12bc3373bf314a8f09bb6bc375b9324ce59552ec11d74aadbfa7e  releases/com/github/heyoulin/seata/seata-rm/2.8.2.B/seata-rm-2.8.2.B.jar
